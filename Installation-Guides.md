@@ -2,4 +2,47 @@ Get tvsetup working in an IPTV application of your choice!
 
 ## TVirl
 
-example text
+**Not recommended for use since the Live Channels application is buggy and keeps showing no sources unless you mess around.**
+
+### OS compatibility
+
+Android TV (version unknown)
+
+### Install required applications
+
+2 applications are required for this, install them onto your device before proceeding.
+
+* [Live Channels](https://play.google.com/store/apps/details?id=com.google.android.tv)
+* [TVirl](https://play.google.com/store/apps/details?id=by.stari4ek.tvirl)
+
+### The guide
+
+Head over into your app library, and find the Live Channels option. Click on it to launch it.
+
+![image](https://user-images.githubusercontent.com/56035537/235247863-8e2198a1-3c47-43e9-ab42-c4030bf611cc.png)
+
+You'll be greeted with a set up screen, just click right a few times to get rid of it. You should then be at the sources screen, where we'll want to click on TVirl to set it up.
+
+![image](https://user-images.githubusercontent.com/56035537/235248165-07ec4c37-7ecf-4859-a584-39398c7b73ee.png)
+
+On the window that opens, select 'Playlist URL' and type the link below in.
+
+```
+https://experiencersinternational.github.io/tvsetup/config.m3u
+```
+
+![image](https://user-images.githubusercontent.com/56035537/235248618-333a4905-ddee-4c05-9d0c-9443576213d8.png)
+
+Click 'Continue' and after that, click 'Install'.
+
+![image](https://user-images.githubusercontent.com/56035537/235248872-ebfe8047-a9ca-4d1d-8c46-4510f2286aa6.png)
+
+The channels will now be added. After that's done, click on 'TV!' to begin watching TV in Live Channels.
+
+![image](https://user-images.githubusercontent.com/56035537/235249052-d6c96f2d-a00f-4285-9b54-a91c5d293dcd.png)
+
+You've done everything that you need to get this set-up! Enjoy!
+
+![image](https://user-images.githubusercontent.com/56035537/235249439-d79edb9e-78ac-4dd8-bd28-11bebd772ce7.png)
+
+You may be able to record content with TVirl, but I'm not entirely sure whether it works.
