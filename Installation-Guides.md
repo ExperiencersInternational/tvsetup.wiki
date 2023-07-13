@@ -12,8 +12,10 @@ Android TV (version unknown)
 
 2 applications are required for this, install them onto your device before proceeding.
 
-* [Live Channels](https://play.google.com/store/apps/details?id=com.google.android.tv)
+* [Live Channels](https://play.google.com/store/apps/details?id=com.google.android.tv) or [Mochi Live TV ∆](https://play.google.com/store/apps/details?id=com.brunochanrio.mochitif.tv)
 * [TVirl](https://play.google.com/store/apps/details?id=by.stari4ek.tvirl)
+
+∆ Mochi Live TV is essentially a fork of Live Channels, so therefore you can use this instead of Live Channels. In this guide, Live Channels is used though. Please note that Live Channels is deprecated by Google though.
 
 ### The guide
 
