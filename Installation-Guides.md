@@ -48,3 +48,19 @@ You've done everything that you need to get this set-up! Enjoy!
 ![image](https://user-images.githubusercontent.com/56035537/235249439-d79edb9e-78ac-4dd8-bd28-11bebd772ce7.png)
 
 You may be able to record content with TVirl, but I'm not entirely sure whether it works.
+
+## Jellyfin
+
+You can also set this up on a Jellyfin server, which will allow you to record as much as you want with zero restrictions compared to other apps. Plus, all traffic is handled by the server (for example, if you connect to your server from abroad and watch TV, you won't run into any region blocking restrictions).
+
+Jellyfin has a pretty good guide already available at https://jellyfin.org/docs/general/server/live-tv/setup-guide/. You'll need to follow the instructions for manual setup with M3U tuner, and input the following address for the File/URL field.
+
+```
+https://experiencersinternational.github.io/tvsetup/config.m3u
+```
+
+You'll then need to add guide data using XMLTV, with the following address.
+
+```
+https://raw.githubusercontent.com/dp247/Freeview-EPG/master/epg.xml
+```
